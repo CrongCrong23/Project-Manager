@@ -160,7 +160,7 @@ const CaseStudies = () => {
                   </div>
 
                   {/* Right Image */}
-                  <div className="lg:w-1/3 relative hidden md:block">
+                  <div className="lg:w-1/3 relative w-full mt-8 lg:mt-0">
                     <div className="absolute inset-0 -top-10 -right-10 -bottom-10 bg-background rotate-3 transform origin-bottom-right rounded-bl-3xl"></div>
                     <img 
                       src={study.image} 
